@@ -1,5 +1,13 @@
 # Vercel Sandbox Architecture
 
+> Part of the sys-dissect empirical sandbox series by Onkar Badve. Comparison matrix and sibling teardowns: [github.com/sys-dissect](https://github.com/sys-dissect). Siblings: [Meta Muse](https://github.com/sys-dissect/meta-muse-sandbox-architecture), [Gemini Spark](https://github.com/sys-dissect/gemini-spark-sandbox-architecture), [Gemini Notebook (NotebookLM)](https://github.com/sys-dissect/gemini-notebook-sandbox-architecture).
+
+| Runtime | Isolation | CPU / RAM | Kernel | Egress | Persistence | Measured |
+|---|---|---|---|---|---|---|
+| Firecracker microVM | hardware VM; real root, all 41 caps, no user namespace | 2 vCPU, 4 GiB | Linux 6.18.56 | full NAT + TLS MITM proxy; 25/445/UDP123 blocked | 45-min Hobby session; persistence not measured | 2026-11-23 |
+
+
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/downloads/release/python-3120/)
 
@@ -88,3 +96,14 @@ The evidence in this repo is scrubbed. The per-sandbox Ed25519 `--pubkey` value 
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Cite this
+
+```bibtex
+@misc{badve2026vercel,
+  author = {Badve, Onkar (sys-dissect)},
+  title  = {Vercel sandbox architecture},
+  year   = {2026},
+  url    = {https://github.com/sys-dissect/vercel-sandbox-architecture}
+}
+```
